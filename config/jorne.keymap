@@ -52,16 +52,6 @@
             bindings = <&bt BT_SEL 1>;
             key-positions = <40 38 31>;
         };
-
-        alt+1 {
-            bindings = <&kp LA(KP_NUMBER_1)>;
-            key-positions = <30 29>;
-        };
-
-        alt+2 {
-            bindings = <&kp LA(KP_NUMBER_2)>;
-            key-positions = <31 30>;
-        };
     };
 
     keymap {
