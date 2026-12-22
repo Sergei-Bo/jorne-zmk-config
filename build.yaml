@@ -14,8 +14,8 @@
 ---
 include:
  # - board: nrfmicro_13
-  - board: nice_nano
+  - board: nice_nano//zmk
     shield: jorne_left
-  - board: nice_nano
+  - board: nice_nano//zmk
 # - board: nrfmicro_13
     shield: jorne_right
