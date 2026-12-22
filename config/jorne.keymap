@@ -54,12 +54,12 @@
         };
 
         alt+1 {
-            bindings = <&kp LA(KP_NUMBER_1)>;
+            bindings = <&kp LA(N1)>;
             key-positions = <29 30>;
         };
 
         alt+2 {
-            bindings = <&kp LA(KP_NUMBER_2)>;
+            bindings = <&kp LA(NUMBER_2)>;
             key-positions = <31 30>;
         };
     };
